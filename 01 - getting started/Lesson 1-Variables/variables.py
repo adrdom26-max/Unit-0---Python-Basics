@@ -15,4 +15,14 @@ student_height = 5.8
 
 #Demo3: Variables Can Change
 score = 85
-print(f"Score: {score}"
+print(f"Score: {score}")
+
+
+name = "Super Marcus"
+age = 18
+hero_height = 6.1
+is_hero = True
+special_tool = "Sunshine Staff"
+print(name + " is " +str(age) + " years old.")
+print("Is Hero")
+print("Speical Tool is Sunshine Staff")
